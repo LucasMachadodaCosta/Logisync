@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<title>LogiSync Dashboard</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f4f4f4;
+    font-family: 'Work Sans', sans-serif;
+    color: #1f2937;
+
+    overflow-x: hidden;
+}
+
+/* HEADER */
+
+header{
+    width: 100%;
+    background: rgb(255, 145, 0);
+
+    padding: 18px 10px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.navbar{
+    text-decoration: none;
+
+    color: white;
+
+    font-size: .95rem;
+    font-weight: 500;
+
+    transition: .3s;
+}
+
+.navbar:hover{
+    color: #311B00;
+}
+
+/* SECTION */
+
+.chart-section{
+    width: 100%;
+
+    padding: 25px 12px 50px;
+}
+
+/* CONTAINER */
+
+.chart-container{
+    width: 100%;
+
+    background: white;
+
+    padding: 25px 15px;
+
+    border-radius: 22px;
+
+    box-shadow:
+    0px 5px 20px rgba(0,0,0,0.08);
+}
+
+/* TITULO */
+
+.chart-title{
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 2rem;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+    color: rgb(255, 145, 0);
+
+    margin-bottom: 40px;
+}
+
+/* GRAFICO */
+
+.chart{
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    gap: 10px;
+
+    height: 260px;
+}
+
+/* BARRAS */
+
+.bar-box{
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.number{
+    font-size: .8rem;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: rgb(255, 145, 0);
+}
+
+.bar{
+    width: 100%;
+
+    max-width: 42px;
+
+    border-radius: 12px 12px 0px 0px;
+
+    background: linear-gradient(
+        to top,
+        rgb(255, 145, 0),
+        rgb(255, 187, 0)
+    );
+
+    transition: .3s;
+
+    box-shadow:
+    0px 8px 15px rgba(255,145,0,0.15);
+}
+
+.bar:hover{
+    transform: scaleY(1.05);
+}
+
+.bar1{
+    height: 180px;
+}
+
+.bar2{
+    height: 140px;
+}
+
+.bar3{
+    height: 210px;
+}
+
+.bar4{
+    height: 110px;
+}
+
+.bar5{
+    height: 165px;
+}
+
+.label{
+    margin-top: 10px;
+
+    font-size: .68rem;
+    font-weight: 600;
+
+    text-align: center;
+
+    color: #374151;
+}
+
+/* TABLET */
+
+@media (min-width: 768px){
+
+    .chart-container{
+        max-width: 950px;
+
+        margin: auto;
+
+        padding: 40px;
+    }
+
+    .chart-title{
+        font-size: 2.7rem;
+    }
+
+    .chart{
+        height: 350px;
+
+        gap: 20px;
+    }
+
+    .bar{
+        max-width: 70px;
+    }
+
+    .bar1{ height: 280px; }
+    .bar2{ height: 220px; }
+    .bar3{ height: 310px; }
+    .bar4{ height: 170px; }
+    .bar5{ height: 260px; }
+
+    .label{
+        font-size: .95rem;
+    }
+
+    .number{
+        font-size: .95rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+    <a class="navbar" href="index.html">Dashboard</a>
+    <a class="navbar" href="grafico.html">Gestão de EPIs</a>
+    <a class="navbar" href="estoque.html">Estoque</a>
+    <a class="navbar" href="sobre.html">Sobre</a>
+</nav>
+
+</header>
+
+<section class="chart-section">
+
+<div class="chart-container">
+
+<h1 class="chart-title">
+GESTÃO DE EPIs
+</h1>
+
+<div class="chart">
+
+<div class="bar-box">
+    <span class="number">82%</span>
+    <div class="bar bar1"></div>
+    <span class="label">Capacetes</span>
+</div>
+
+<div class="bar-box">
+    <span class="number">64%</span>
+    <div class="bar bar2"></div>
+    <span class="label">Luvas</span>
+</div>
+
+<div class="bar-box">
+    <span class="number">91%</span>
+    <div class="bar bar3"></div>
+    <span class="label">Óculos</span>
+</div>
+
+<div class="bar-box">
+    <span class="number">48%</span>
+    <div class="bar bar4"></div>
+    <span class="label">Botinas</span>
+</div>
+
+<div class="bar-box">
+    <span class="number">76%</span>
+    <div class="bar bar5"></div>
+    <span class="label">Máscaras</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
